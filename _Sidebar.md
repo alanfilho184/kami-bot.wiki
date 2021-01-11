@@ -5,7 +5,7 @@
   * # [Home](https://github.com/Kamikaze184/KamiBot/wiki)
 
   * ## Dados:
-    * ### [roll (r)](https://github.com/Kamikaze184/KamiBot/wiki/roll-(r))
+    * ### [roll (r)](https://github.com/Kamikaze184/Kami/wiki/roll-(r))
     * ### [insanidade (ins)](https://github.com/Kamikaze184/KamiBot/wiki/insanidade-(ins))
     * ### [sucesso](https://github.com/Kamikaze184/KamiBot/wiki/sucesso)
   * ## Ficha:
