@@ -21,3 +21,4 @@
     * ### [sugestão (bug, report, duvida, suporte)](https://github.com/Kamikaze184/Kami/wiki/sugest%C3%A3o-(bug,-report,-duvida,-suporte))
     * ### botinfo (bi)
     * ### linguagem (lang)
+    * ### ping
