@@ -2,22 +2,22 @@
 
 # Selecione o comando que deseja ver como funciona:
 
-  * # [Home](https://github.com/Kamikaze184/KamiBot/wiki)
+  * # [Home](https://github.com/Kamikaze184/Kami/wiki)
 
   * ## Dados:
     * ### [roll (r)](https://github.com/Kamikaze184/Kami/wiki/roll-(r))
-    * ### [insanidade (ins)](https://github.com/Kamikaze184/KamiBot/wiki/insanidade-(ins))
-    * ### [sucesso](https://github.com/Kamikaze184/KamiBot/wiki/sucesso)
+    * ### [insanidade (ins)](https://github.com/Kamikaze184/Kami/wiki/insanidade-(ins))
+    * ### [sucesso](https://github.com/Kamikaze184/Kami/wiki/sucesso)
   * ## Ficha:
-    * ### [ficha (f)](https://github.com/Kamikaze184/KamiBot/wiki/ficha-(f))
+    * ### [ficha (f)](https://github.com/Kamikaze184/Kami/wiki/ficha-(f))
     * ### atributos
-    * ### [listar](https://github.com/Kamikaze184/KamiBot/wiki/listar)
-    * ### [renomear](https://github.com/Kamikaze184/KamiBot/wiki/renomear)
-    * ### [apagar](https://github.com/Kamikaze184/KamiBot/wiki/apagar)
-    * ### [enviar](https://github.com/Kamikaze184/KamiBot/wiki/enviar)
-    * ### [enviar_txt](https://github.com/Kamikaze184/KamiBot/wiki/enviar_txt)
-    * ### [enviar_atributo (enviar_atb)](https://github.com/Kamikaze184/KamiBot/wiki/enviar_atributo)
+    * ### [listar](https://github.com/Kamikaze184/Kami/wiki/listar)
+    * ### [renomear](https://github.com/Kamikaze184/Kami/wiki/renomear)
+    * ### [apagar](https://github.com/Kamikaze184/Kami/wiki/apagar)
+    * ### [enviar](https://github.com/Kamikaze184/Kami/wiki/enviar)
+    * ### [enviar_txt](https://github.com/Kamikaze184/Kami/wiki/enviar_txt)
+    * ### [enviar_atributo (enviar_atb)](https://github.com/Kamikaze184/Kami/wiki/enviar_atributo)
   * ## Outros:
-    * ### [sugestão (bug, report, duvida, suporte)](https://github.com/Kamikaze184/KamiBot/wiki/sugest%C3%A3o-(bug,-report,-duvida,-suporte))
+    * ### [sugestão (bug, report, duvida, suporte)](https://github.com/Kamikaze184/Kami/wiki/sugest%C3%A3o-(bug,-report,-duvida,-suporte))
     * ### botinfo (bi)
     * ### linguagem (lang)
